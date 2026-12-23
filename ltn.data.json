@@ -1,1 +1,32 @@
-
+{
+  "version": 53,
+  "label": "LTN TIVI Me 20Kenh Online v53",
+  "channelCount": 20,
+  "lastIndex": 4,
+  "fillScreen": false,
+  "audioGainMode": 2,
+  "customOrder": [
+    "https://freem3u.xyz/api/live/play.m3u8?vid=25",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=26",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=219",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=220",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=190",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=193",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=194",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=66",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=35",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=46",
+    "https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8",
+    "https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8",
+    "https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=54",
+    "https://freem3u.xyz/api/live/play.m3u8?vid=72",
+    "https://vmttv.dpdns.org/tv360/?id=vtv3",
+    "https://vmttv.dpdns.org/tv360/?id=vtv6",
+    "https://vmttv.dpdns.org/VTVGo/?sctv9",
+    "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8",
+    "https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dscasia.smil/manifest.mpd"
+  ],
+  "overrideUrls": {},
+  "extraSources": []
+}
